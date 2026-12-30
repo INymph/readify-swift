@@ -14,7 +14,7 @@ settings:
 packages:
   sherpa-onnx:
     url: https://github.com/k2-fsa/sherpa-onnx
-    branch: master
+    from: "2.0.4"
 targets:
   Readify:
     type: application
