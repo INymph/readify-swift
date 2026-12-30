@@ -1,0 +1,6 @@
+.DS_Store
+build/
+DerivedData/
+Readify.xcodeproj/
+App/Resources/Models/kokoro/*
+!App/Resources/Models/kokoro/.gitkeep
